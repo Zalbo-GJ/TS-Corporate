@@ -1,32 +1,30 @@
-<div align="center">
+<a href="https://ts-corporate-pi.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" alt="TS Corporate: Company website for a group with three businesses: consulting, farming and import/export." width="100%">
+</picture></a>
 
-# TS Corporate
+<p align="center">
+  <a href="https://ts-corporate-pi.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-3b82f6?style=for-the-badge" alt="Open live demo"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_start-30363d?style=for-the-badge" alt="Quick start"></a>
+  <br>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+</p>
 
-**Company website for a group with three businesses: consulting, farming and import/export.**
+<table>
+  <tr>
+    <td width="50%" valign="top">📄&nbsp; Landing page with vision, sectors and services</td>
+    <td width="50%" valign="top">📄&nbsp; Pages for TS Consulting Firm, TS Farm and TS Import/Export</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">📄&nbsp; About, Projects and Partners & Clients pages</td>
+    <td width="50%" valign="top">🔎&nbsp; Sitemap and robots.txt for search engines</td>
+  </tr>
+</table>
 
-<a href="https://ts-corporate-pi.vercel.app"><img src="https://img.shields.io/badge/Live_demo-ts--corporate--pi.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
+<a id="-quick-start"></a>
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-
-</div>
-
-<br>
-
-<p align="center"><a href="https://ts-corporate-pi.vercel.app"><img src="docs/screenshot.jpg" alt="TS Corporate home page" width="900"></a></p>
-
-## About
-
-A multi-page corporate site built with the Next.js App Router. Each of the three companies in the group (TS Consulting Firm, TS Farm and TS Import/Export) has its own page with an overview, services, values and organisation chart.
-
-## Features
-
-- Landing page with vision, sectors and services
-- Pages for TS Consulting Firm, TS Farm and TS Import/Export
-- About, Projects and Partners & Clients pages
-- Sitemap and robots.txt for search engines
-- Responsive navigation bar and footer
-
-## Run it locally
+<details>
+<summary><b>🚀 Quick start</b></summary>
 
 ```bash
 git clone https://github.com/Zalbo-GJ/TS-Corporate.git
@@ -37,7 +35,10 @@ npm run dev
 
 Then open http://localhost:3000.
 
-## Tech stack
+</details>
+
+<details>
+<summary><b>🧰 Tech stack</b></summary>
 
 | Layer | Tools |
 | --- | --- |
@@ -46,6 +47,6 @@ Then open http://localhost:3000.
 | Styling | Tailwind CSS, React Icons |
 | Hosting | Vercel |
 
----
+</details>
 
-<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
+<p align="right"><sub>Made by <a href="https://github.com/Zalbo-GJ">Zalbo</a> · more projects on my profile</sub></p>
