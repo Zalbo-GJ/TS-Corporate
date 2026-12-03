@@ -1,7 +1,7 @@
-<a href="https://ts-corporate-pi.vercel.app"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
   <img src="docs/hero-light.svg" alt="TS Corporate: Company website for a group with three businesses: consulting, farming and import/export." width="100%">
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://ts-corporate-pi.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-3b82f6?style=for-the-badge" alt="Open live demo"></a>
@@ -18,6 +18,19 @@
   <tr>
     <td width="50%" valign="top">📄&nbsp; About, Projects and Partners & Clients pages</td>
     <td width="50%" valign="top">🔎&nbsp; Sitemap and robots.txt for search engines</td>
+  </tr>
+</table>
+
+<h3 align="center">📸 Screens</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/01-home.jpg"><img src="docs/screens/01-home.jpg" alt="Home: Group vision and services"></a><br><b>Home</b><br><sub>Group vision and services</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/02-ts-farm.jpg"><img src="docs/screens/02-ts-farm.jpg" alt="TS Farm: A page for each business"></a><br><b>TS Farm</b><br><sub>A page for each business</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/03-projects.jpg"><img src="docs/screens/03-projects.jpg" alt="Projects: Delivered work with photos"></a><br><b>Projects</b><br><sub>Delivered work with photos</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/04-clients-and-partners.jpg"><img src="docs/screens/04-clients-and-partners.jpg" alt="Clients and partners: Logo wall of partners"></a><br><b>Clients and partners</b><br><sub>Logo wall of partners</sub></td>
   </tr>
 </table>
 
